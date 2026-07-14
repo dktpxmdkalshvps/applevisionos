@@ -1,0 +1,6 @@
+{
+  "name": "visionOS Preview",
+  "description": "A landing page concept for visionOS featuring a 3D Spline interactive scene.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
